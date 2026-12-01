@@ -1,47 +1,83 @@
 <div align="center">
 
-# Daniyal Ali
+  <!-- Animated Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=35,40,45,50&height=220&section=header&text=Daniyal-ali-code&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%26amp%3B%20Open-Source%20Builder&descSize=18&descAlignY=62" width="100%" />
 
-**Computer Science Student | Software Development**
+  <!-- Animated Typewriter -->
+  <a href="https://github.com/Daniyal-ali-code">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=88C0D0&center=true&vCenter=true&width=620&height=50&lines=Full-Stack%20Engineer%20%26%20Open-Source%20Builder%20%F0%9F%9A%80;Open-Source%20Contributor%20%E2%9A%A1;Building%20Next-Gen%20Systems%20%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  </a>
 
-Building practical applications with Python, C++, React, and TypeScript.
-
-[GitHub Repositories](https://github.com/Daniyal-ali-code?tab=repositories) · [Salim Habib University](https://www.shu.edu.pk/)
+  <p align="center">
+    <img src="https://img.shields.io/badge/Focus-Full-Stack%20%26%20Cloud%20Architecture-88c0d0?style=for-the-badge&logo=github&logoColor=white" alt="Focus" />
+    <img src="https://img.shields.io/badge/Location-Global-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=Daniyal-ali-code&label=Profile%20Views&color=88c0d0&style=for-the-badge" alt="Profile Views" />
+  </p>
 
 </div>
 
 ---
 
-## About
+### 👨‍💻 About Me
 
-I am a Computer Science student interested in building useful software and learning through hands-on projects. My work includes desktop applications, web interfaces, and academic projects involving programming fundamentals and operating systems.
-
-- **Currently exploring:** frontend development, Python applications, and C++.
-- **Interested in:** accessible software, practical problem-solving, and open-source development.
-- **Approach:** build, test, document, and improve projects incrementally.
-
-## Technologies
-
-**Languages:** Python · C++ · Java · JavaScript · TypeScript
-
-**Web:** React · Next.js · HTML · CSS · Tailwind CSS
-
-**Tools and concepts:** Git · GitHub · PostgreSQL · OpenCV · MediaPipe
-
-## Featured projects
-
-| Project | Description | Main technologies |
-|---|---|---|
-| [Gestify](https://github.com/Daniyal-ali-code/gestify) | Desktop hand-gesture and ASL fingerspelling recognition prototype with custom training tools | Python, MediaPipe, OpenCV |
-| [FixMyArea](https://github.com/Daniyal-ali-code/fixmyarea) | Community issue reporting and tracking platform | Next.js, React, PostgreSQL |
-| [E-SHOP](https://github.com/Daniyal-ali-code/E-SHOP) | Responsive e-commerce frontend with catalogue, cart, and simulated checkout | React, TypeScript, Tailwind CSS |
-| [Process State Simulator](https://github.com/Daniyal-ali-code/Process-State-and-Process-Management-Simulator) | Terminal-based operating-system process and scheduling simulator | C++, C++20 |
-
-## Find me on GitHub
-
-- Browse my [repositories](https://github.com/Daniyal-ali-code?tab=repositories).
-- Explore my [recent activity](https://github.com/Daniyal-ali-code?tab=overview).
+```yaml
+name: Daniyal-ali-code
+role: Full-Stack Engineer & Open-Source Builder
+location: Global
+bio: Building high-performance software and open-source tooling.
+```
 
 ---
 
-*This profile highlights projects and technologies I have worked with. Features and project status are documented in each repository.*
+### 🛠️ Tech Stack & Ecosystem
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,react,nextjs,typescript,javascript,tailwind,nodejs,docker,git" alt="Tech Stack" />
+</div>
+
+---
+
+### 📊 Real-Time GitHub Analytics
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <td>
+        <a href="https://github.com/Daniyal-ali-code">
+          <img src="https://github-readme-stats.vercel.app/api?username=Daniyal-ali-code&show_icons=true&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=88c0d0" height="195" alt="GitHub Stats" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/Daniyal-ali-code">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniyal-ali-code&layout=compact&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff" height="195" alt="Top Languages" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+### 🐍 Contribution Activity Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/assets/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/assets/github-contribution-grid-snake.svg?v=2" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/assets/github-contribution-grid-snake-dark.svg?v=2" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <details>
+    <summary><strong>🧊 Click to Expand 3D Isometric Contribution Graph</strong></summary>
+    <br/>
+    <img src="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" alt="3D Profile Graph" width="100%" />
+  </details>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=35,40,45,50&height=120&section=footer" width="100%" />
+</div>

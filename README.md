@@ -69,11 +69,7 @@ bio: Building high-performance software and open-source tooling.
 </div>
 
 <div align="center">
-  <details>
-    <summary><strong>🧊 Click to Expand 3D Isometric Contribution Graph</strong></summary>
-    <br/>
-    <img src="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" alt="3D Profile Graph" width="100%" />
-  </details>
+  <img src="https://raw.githubusercontent.com/Daniyal-ali-code/Daniyal-ali-code/main/profile-3d-contrib/profile-night-rainbow.svg?v=2" alt="3D Profile Graph" width="100%" />
 </div>
 
 ---

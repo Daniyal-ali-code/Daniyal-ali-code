@@ -10,7 +10,7 @@
 
   <p align="center">
     <img src="https://img.shields.io/badge/Focus-Full-Stack%20%26%20Cloud%20Architecture-88c0d0?style=for-the-badge&logo=github&logoColor=white" alt="Focus" />
-    <img src="https://img.shields.io/badge/Location-Global-10B981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+    <img src="https://img.shields.io/badge/Location-Global-10B981?style=for-the-badge" alt="Location" />
     <img src="https://komarev.com/ghpvc/?username=Daniyal-ali-code&label=Profile%20Views&color=88c0d0&style=for-the-badge" alt="Profile Views" />
   </p>
 
@@ -44,12 +44,12 @@ bio: Building high-performance software and open-source tooling.
     <tr>
       <td>
         <a href="https://github.com/Daniyal-ali-code">
-          <img src="https://github-readme-stats.vercel.app/api?username=Daniyal-ali-code&show_icons=true&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=88c0d0" height="195" alt="GitHub Stats" />
+          <img src="https://github-stats-extended.vercel.app/api?username=Daniyal-ali-code&show_icons=true&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=88c0d0" height="195" alt="GitHub Stats" />
         </a>
       </td>
       <td>
         <a href="https://github.com/Daniyal-ali-code">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniyal-ali-code&layout=compact&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff" height="195" alt="Top Languages" />
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Daniyal-ali-code&layout=compact&theme=nord&hide_border=true&bg_color=0d1117&title_color=58a6ff" height="195" alt="Top Languages" />
         </a>
       </td>
     </tr>
